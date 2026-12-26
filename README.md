@@ -32,13 +32,13 @@ Offline chatbot application built for on-device deployment, running the LiquidAI
 
 `on-device LLM` `llama runtime` `offline-first`
 
-### [Agentic Notifier System](https://github.com/PrithiveenKumaarRamkumar/Agentic-Notifier-System) - creator
+### [Agentic Notifier System](https://github.com/PrithiveenKumaarRamkumar/Agentic-Notifier-System) - Proposal
 
 Attention-aware notifier for terminal-based AI agent workflows — routes to the TUI when the user is still in the terminal, to the GUI when they've left for the desktop. Proposal and UX design for human-in-the-loop agent interruption.
 
 `agentic systems` `human-in-the-loop` `developer UX`
 
-### [LoRA finetuning platform](https://github.com/PrithiveenKumaarRamkumar/CustomLLMFineTuning) - contributor
+### [LoRA finetuning platform](https://github.com/PrithiveenKumaarRamkumar/CustomLLMFineTuning) - Sanity check
 
 Dataset sanity pipeline for a custom coding-finetuning platform, plus a visual learning interface that makes LoRA's mechanics legible while training.
 

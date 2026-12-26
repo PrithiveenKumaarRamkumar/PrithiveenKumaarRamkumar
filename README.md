@@ -6,7 +6,7 @@
 
 **Builder of on-device AI systems**
 
-> Product development graduate student at Northeastern University, College of Engineering (GPA 3.75/4.0). I take trained models and make them run on constrained silicon — quantization, network conversion, and runtime tuning across Qualcomm, Texas Instruments, and Renesas platforms.
+> Product development graduate student at Northeastern University, College of Engineering (GPA 3.77/4.0). I take trained models and make them run on constrained silicon — quantization, network conversion, and runtime tuning across Qualcomm, Texas Instruments, and Renesas platforms.
 
 ---
 

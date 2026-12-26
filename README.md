@@ -20,7 +20,7 @@ Quantized multi-task AI models and performed network conversion for embedded tar
 
 ### [IRO robot harness](https://github.com/PrithiveenKumaarRamkumar/edgewatch/tree/iro-companion) - emotionally intelligent desk companion
 
-Custom harness, edgewatch, that lets a team-built desk robot react to people on its own, with all inference on its Raspberry Pi 5. Face-detection and emotion CNNs feed Laya, a small decision model that picks the next scene of movement, eye animation and sound for the robot's hardware abstraction layer to play; a reflex table takes over when Laya is unsure. Held its 15 fps target with no dropped frames in on-robot tests, using models chosen from a [22-configuration benchmark](https://prithiveenkumaarramkumar.github.io/EdgeCNNLatency/) of latency, memory and accuracy.
+Custom harness, edgewatch, that lets a team-built desk robot react to people on its own, with all inference on its Raspberry Pi 5. Face-detection and emotion CNNs feed Laya, a small decision model that picks the next scene of movement, eye animation and sound for the robot's hardware abstraction layer to play; a reflex table takes over when Laya is unsure. Held its 15 fps target with no dropped frames in on-robot tests, using models chosen from a [benchmark](https://prithiveenkumaarramkumar.github.io/EdgeCNNLatency/) of latency, memory and accuracy.
 
 Ran autonomously at NU Launch Labs ([LinkedIn post](https://www.linkedin.com/posts/prithiveen-kumaar_edgeai-embeddedengineering-robotics-activity-7536584826901069825-BsXa)) and is merged into the team's [ei-robot](https://github.com/keivalya/ei-robot) repo ([PR #2](https://github.com/keivalya/ei-robot/pull/2)).
 
